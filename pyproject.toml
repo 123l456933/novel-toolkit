@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novel-toolkit"
+version = "0.1.0"
+description = "网文作者小工具：章节字数统计、存稿管理、更新日历与断更提醒（纯本地） | A local CLI for web-novel authors: word counts, draft stock, update calendar and hiatus warnings."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "123l456933" }]
+keywords = ["novel", "writing", "word-count", "web-novel", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Text Processing",
+]
+
+[project.scripts]
+novel-toolkit = "novel_toolkit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/123l456933/novel-toolkit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
